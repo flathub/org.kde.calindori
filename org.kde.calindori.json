@@ -52,8 +52,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/calindori-26.08.3.tar.xz",
-                    "sha256": "a05132359fcc91cee592bb41521fe51a859d907aacb9adbd60c6ca0497214cab",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/calindori-26.12.0.tar.xz",
+                    "sha256": "a8be5dfc112be681b59261c07a9b4122c51f14278d7f3ec5d8e73504e873cbfb",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
